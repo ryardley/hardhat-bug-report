@@ -86,3 +86,19 @@ v22.14.0
 > p hardhat --version
 3.0.15
 ```
+
+---
+
+### Update
+
+After more investigation I found that making an imperative call to `evm_setIntervalMining` works.
+
+I set up a script to demonstrate this.
+
+```
+pnpm hardhat node
+```
+
+```
+./imperative.sh
+```
